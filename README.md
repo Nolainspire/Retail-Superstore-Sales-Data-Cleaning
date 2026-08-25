@@ -27,10 +27,10 @@ This project focuses on cleaning, standardizing, and consolidating two separate 
 
 ### Order Date Cleaning
   - Standardization of date formats.
-  - Replacement of invalid dates with a default (01/01/2021) and flagged them for review using the Conditional Formatting.
+  - Replacement of invalid dates with a default (01/01/2021) and flagged them for review.
 
 ### Ship Mode Standardization 
-  - Fixed inconsistent and misspelled entries using the Find and Replace function.
+  - Fixed inconsistent and misspelled entries.
   - Ensured the ship modes followed a controlled list: Standard Class, Second Class, Same Day, and First Class.
   - Filled missing values appropriately(Unknown).
 
@@ -39,21 +39,21 @@ This project focuses on cleaning, standardizing, and consolidating two separate 
   - Filled missing values appropriately(Unknown).
 
 ### Category Normalization
-  - Corrected inconsistent entries (e.g., Furn, Office supply) into standardized categories using the Find and Replace function: Technology, Furniture, and Office Supplies.
+  - Corrected inconsistent entries (e.g., Furn, Office supply) into standardized categories: Technology, Furniture, and Office Supplies.
 
 ### Sales Column Cleaning
-  - Removal of currency symbols and formatting inconsistencies ($300 → 300, 125,00 → 125.00) using Find and Replace function.
+  - Removal of currency symbols and formatting inconsistencies ($300 → 300, 125,00 → 125.00).
   - Replaced blanks or invalid entries with 0 and flagged for review.
   - Converted to a numeric column with consistent decimal formatting.
 
 ### Quantity Standardization
-  - Converted text-based values (e.g., five → 5) using Find and Replace Function.
-  - Replaced missing or invalid entries with 0 and flagged for review using the Conditional Formatting.
+  - Converted text-based values to number (e.g., five → 5).
+  - Replaced missing or invalid entries with 0 and flagged for review.
 
 ### Key Insights from Cleaned Dataset
-  - Total Sales Value: $558,071.45 (This was calculated using the SUM function)
-  - Customers Using Standard Class Ship Mode: 2012 ( This was calculated using the COUNTIF(Combined_Data[Ship Mode],"Standard Class"))
-  - Unique Customers in the Dataset: 6 (Calculated by using the COUNTA(UNIQUE(Combined_Data[Customer Name],FALSE,FALSE)))
+  - Total sales reached $558,071.45, providing insight into business performance.
+  - Out of 7,000 rows, 2,012 customers use the Standard Class shipping mode.
+  - There are 6 unique customers within the dataset.
 
 ### Conclusion
 This project successfully cleaned, standardized, and consolidated two separate batches of superstore sales data into a single, analysis-ready dataset. Key issues such as inconsistent dates, customer info, sales formats, categories, and shipping modes were resolved, ensuring accurate and reliable insights. The cleaned dataset enables precise reporting of total sales, customer behavior, and shipping preferences, providing a strong foundation for data-driven business decisions. This exercise highlights the importance of thorough data cleaning in delivering trustworthy analytics and actionable insights.
