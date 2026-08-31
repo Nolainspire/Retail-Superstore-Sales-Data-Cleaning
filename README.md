@@ -1,4 +1,4 @@
-# Data Cleaning
+# Retail Superstore Sales Data Cleaning
   
 ### Project Overview
 This project focuses on cleaning, standardizing, and consolidating two separate batches of retail superstore sales data into a single reliable dataset. The goal was to ensure consistency, accuracy, and readiness for business analysis. Both datasets, though similar in structure, contained inconsistencies, missing values, and formatting errors that required systematic data cleaning and transformation.
